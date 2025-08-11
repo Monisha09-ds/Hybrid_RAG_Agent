@@ -1,0 +1,12 @@
+version: '3.12'
+
+services:
+  hybrid_rag:
+    build: .
+    ports:
+      - "6000:6000"
+    volumes:
+      - ./data:/app/data
+      - ./vector_store:/app/vector_store
+    env_file:
+      - configs/.env

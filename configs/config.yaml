@@ -1,0 +1,15 @@
+# Add your YAML configuration here
+chunk:
+  size: 500
+  overlap: 100
+
+retrieval:
+  top_k: 5
+
+llm:
+  prompt_template: |
+    You are a helpful assistant. Use the following context to answer the question:
+    ---
+    {context}
+    ---
+    Question: {query}

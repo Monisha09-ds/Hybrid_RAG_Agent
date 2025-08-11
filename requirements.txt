@@ -1,0 +1,18 @@
+# Core
+torch
+transformers
+sentence-transformers
+chromadb
+langchain
+python-dotenv
+pydantic
+PyMuPDF
+python-docx
+python-pptx
+
+# API
+fastapi
+uvicorn
+
+# Testing
+pytest
